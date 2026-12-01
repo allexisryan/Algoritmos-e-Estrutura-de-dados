@@ -1,0 +1,12 @@
+Benchmark executado localmente com 100 elementos.
+Entrada pseudoaleatória reproduzível, igual para os seis algoritmos.
+
+Algoritmo         Tempo (ms)   Comparações   Movimentações   Correto
+Bubble Sort          0.037          4719            7245       SIM
+Selection Sort       0.014          4950             279       SIM
+Insertion Sort       0.028          2512            2514       SIM
+Merge Sort           0.009           537            1344       SIM
+Quick Sort           0.007           956             489       SIM
+Heap Sort            0.007          1022            1743       SIM
+
+Observação: os tempos são de uma execução específica e podem variar em outros computadores ou em novas execuções. Os contadores são mais úteis para comparar a quantidade de operações realizadas nessa mesma entrada.

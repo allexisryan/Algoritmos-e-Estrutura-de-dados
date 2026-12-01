@@ -1,0 +1,23 @@
+VALIDAÇÃO LOCAL DO PROJETO
+
+Ambiente: GCC 14.2.0 e GNU Make.
+
+1. Compilação e testes
+Comando: make clean && make all && make test
+Resultado: compilação concluída sem avisos e 30/30 testes aprovados.
+
+2. Cobertura
+Comando: make coverage
+Resultado: 100% das linhas executadas em cada um dos seis arquivos de algoritmos. Os percentuais de desvios estão detalhados em cobertura.md.
+
+3. Profiling
+Comando: make profile
+Resultado: relatório bruto criado em docs/perfil_bruto.txt. A função intercalar apareceu com maior tempo próprio nesta execução curta. A interpretação está em perfil.md.
+
+4. Análise estática
+Comando previsto: make cppcheck
+Resultado: não executado neste ambiente porque o cppcheck não está instalado. É necessário executar esse comando em um computador com cppcheck disponível antes da entrega final.
+
+5. Benchmark
+Comando: ./build/ordenacao --benchmark 100
+Resultado: os seis algoritmos ordenaram corretamente a entrada. Os valores medidos estão em benchmark_resultado.txt.

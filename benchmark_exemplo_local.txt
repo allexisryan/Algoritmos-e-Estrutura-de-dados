@@ -1,0 +1,10 @@
+
+Benchmark com 100 elementos (entrada aleatoria reproduzivel)
+Algoritmo            Tempo (ms)        Comparacoes      Movimentacoes    Correto
+-------------------------------------------------------------------------------
+Bubble Sort               0.131               4719               7245        SIM
+Selection Sort            0.013               4950                279        SIM
+Insertion Sort            0.003               2512               2514        SIM
+Merge Sort                0.008                537               1344        SIM
+Quick Sort                0.005                956                489        SIM
+Heap Sort                 0.005               1022               1743        SIM
